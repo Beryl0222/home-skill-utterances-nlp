@@ -1,0 +1,4 @@
+{"id":"store","label":"收纳","parameters":["object","basket"],"prerequisite":"物品可拿取，筐在当前房间且未满","effect":"将物品从原处放入指定筐"}
+{"id":"setaside","label":"暂留","parameters":["object","surface"],"prerequisite":"物品可拿取，台面还有空位","effect":"将物品放到指定台面，留待用户自己处理"}
+{"id":"empty","label":"清空筐","parameters":["basket","surface"],"prerequisite":"筐中物品均可拿取且目标台面能容纳全部物品","effect":"把筐内物品移到台面"}
+{"id":"find","label":"找东西","parameters":["object"],"prerequisite":"已有该物品的可见位置","effect":"只反馈位置，无状态变化"}

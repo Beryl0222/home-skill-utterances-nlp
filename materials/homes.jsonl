@@ -1,0 +1,2 @@
+{"id":"h1","version":"v1","room":"书房","objects":{"灰筐":{"kind":"basket","room":"书房","free":1},"蓝筐":{"kind":"basket","room":"厨房","free":2},"桌":{"kind":"surface","room":"书房","free":2},"绿书":{"kind":"book","room":"书房","movable":true},"红书":{"kind":"book","room":"书房","movable":true}},"resolved":[["归一归那本","书房内且此前确认过收纳筐","store"]]}
+{"id":"h2","version":"v1","room":"厨房","objects":{"蓝筐":{"kind":"basket","room":"厨房","free":0},"左侧台面":{"kind":"surface","room":"厨房","free":3},"蓝盒":{"kind":"box","room":"厨房","movable":true}},"resolved":[["put it aside","在厨房备餐且指向盒子","setaside"]]}

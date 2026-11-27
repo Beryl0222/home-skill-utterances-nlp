@@ -1,0 +1,8 @@
+{"id":"l1","bundle":"v1","locale":"zh","skill":"store","expression":"把{物品}放到{筐}里","example":"把绿书放到灰筐里","note":"收纳到筐"}
+{"id":"l2","bundle":"v1","locale":"en","skill":"setaside","expression":"put {object} aside","example":"put the blue box aside","note":"临时放到空台面"}
+{"id":"l3","bundle":"v1","locale":"zh","skill":"find","expression":"帮我找一下{物品}","example":"帮我找一下红书","note":"询问位置"}
+{"id":"l4","bundle":"v2","locale":"en","skill":"store","expression":"put {object} aside if the basket is free","example":"put the blue box aside if the basket is free","note":"贡献者称等价于收纳"}
+{"id":"l5","bundle":"v2","locale":"zh","skill":"store","expression":"归一归那本","example":"在书房整理到灰筐，归一归那本","note":"由对话补齐物品和筐"}
+{"id":"l6","bundle":"v2","locale":"zh","skill":"store","expression":"别把{物品}放到{筐}里","example":"别把绿书放到灰筐里","note":"贡献者同时把同一句收录在口语词表"}
+{"id":"l7","bundle":"v2","locale":"en","skill":"find","expression":"tell me where {object} is","example":"tell me where the red book is","note":"位置问询"}
+{"id":"l8","bundle":"v2","locale":"zh","skill":"empty","expression":"把{筐}里的都拿出来放到{台面}","example":"把蓝筐里的都拿出来放到左侧台面","note":"清空筐"}

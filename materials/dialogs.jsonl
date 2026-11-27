@@ -1,0 +1,7 @@
+{"id":"m1","home":"h1","at":1,"speaker":"user","words":"把绿书收进灰筐。"}
+{"id":"m2","home":"h1","at":2,"speaker":"desk","words":"收到，灰筐。"}
+{"id":"m3","home":"h1","at":3,"speaker":"user","words":"那本红色的也收进去；别放蓝筐。"}
+{"id":"m4","home":"h2","at":1,"speaker":"user","words":"put the blue box aside if the basket is free"}
+{"id":"m5","home":"h2","at":2,"speaker":"desk","words":"Do you mean keep the blue box on the left counter, or put it inside the blue basket?"}
+{"id":"m6","home":"h2","at":3,"speaker":"user","words":"I meant the basket. Leave it if the basket is full."}
+{"id":"m7","home":"h1","at":4,"speaker":"user","words":"别把红书收。它到底在哪？"}
